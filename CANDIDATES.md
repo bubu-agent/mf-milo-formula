@@ -13,7 +13,7 @@ sketch."
 
 ## Picked
 
-The LOCK/PIPELINE/SOUND LOCK/SCENES structure in main.py (~950 chars):
+The LOCK/PIPELINE/SOUND LOCK/SCENES structure in main.py (999 chars):
 
 - One verbatim character-lock string, with the explicit rule "paste
   verbatim, never paraphrase" — the single strongest anti-drift device,
